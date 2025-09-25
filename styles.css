@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Risque&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    background-color:  #00523f;
+    height: 100vh;
+    border-radius: 25px;
+    display: flex;
+    gap: 3rem;
+}
+
+.formSide {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.formSide > img {
+    width: 150px;
+    margin: 3rem 0 1rem;
+}
+
+.formSide > h1 {
+    font-family: "Risque", serif;
+    text-transform: capitalize;
+    font-weight: 200;
+    color: white;
+}
+   
+.formInput {
+    border-bottom: 2px solid #fff;
+    margin-top: 1rem;
+}
+
+.formInput > label {
+    color: #fff;
+    text-transform: capitalize;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+}
+
+.formInput > input {
+    width: 100%;
+    margin-top: 10px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+form > a {
+    /* border: yellow solid 2px; */
+    color: white;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+     font-size: 12px;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: end;
+    margin-block: 0.5rem;
+}
+
+.btn {
+    width: 100%;
+    padding-block: 0.4rem;
+    background-color: #ffc43a;
+    border: none;
+    color: #00523f;
+    font-weight: 500;
+    text-transform: uppercase;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: "Roboto" sans-serif;
+}
+
+.formSide > a {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Risque", sans-serif;
+    margin-top: 3.5rem;
+
+  /* Letter-Spacing: 6px;*/
+  font-size: 18px;   
+}
+
+.formSide > a > img {
+    width: 30px;
+}
+
+/* Styling for formSide*/
+.formImgSide {
+    position: relative;
+    width: 43%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formImgSide > img:first-child {
+    width: 100px;
+    position: absolute;
+    top: 0;
+    left: 4rem;  
+}
+
+.formImgSide > img:nth-child(2) {
+   width: 250px;
+   position: absolute;
+   z-index: 1;
+}
+
+.curveImg {
+    width: 100%;
+    height: 85vh;
+    position: absolute;
+    bottom: 0;
+}
+
+.curveImg > img {
+    width: 100%;
+    height: 100%;
+}
+
